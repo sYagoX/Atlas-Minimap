@@ -1,0 +1,22 @@
+name: AtlasPolicy
+version: 1.0.0
+main: dev.atlasminimap.paper.AtlasPolicyPlugin
+api-version: '1.21'
+description: Reference Paper plugin to configure and test Atlas Minimap server restrictions.
+authors: [sYagoX]
+website: https://github.com/sYagoX/AtlasMinimap
+
+commands:
+  atlaspolicy:
+    description: Manage and reload Atlas Minimap server restrictions.
+    usage: /atlaspolicy <reload|status|set>
+    aliases: [ap]
+    permission: atlaspolicy.admin
+
+permissions:
+  atlaspolicy.admin:
+    description: Allows reloading and managing AtlasPolicy.
+    default: op
+  atlaspolicy.bypass:
+    description: Optional bypass permission when respect-bypass-permission is true.
+    default: false

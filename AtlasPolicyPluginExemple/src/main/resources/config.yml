@@ -1,0 +1,18 @@
+# Default policy sent to players running Atlas Minimap (v1.2+).
+minimap: false
+worldMap: false
+waypoints: false
+message: "Minimaps are disabled on this server."
+
+# Set true if players with permission "atlaspolicy.bypass" should ignore restrictions.
+respect-bypass-permission: false
+
+# Optional per-world overrides (world folder name -> settings).
+# Example:
+# worlds:
+#   world_nether:
+#     minimap: false
+#     worldMap: false
+#     waypoints: false
+#     message: "Minimaps are disabled in the Nether."
+worlds: {}
