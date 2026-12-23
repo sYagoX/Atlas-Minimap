@@ -49,6 +49,25 @@ Select a waypoint as your destination to highlight it and display its name, dist
 | Return to your position | **Recenter**, or **R** while the map is open |
 | Customize Atlas | **Settings** gear button |
 
+### For server owners & plugin developers
+
+Servers using Paper, Spigot, Velocity, or compatible plugins can restrict Atlas Minimap without installing any mod on the server by sending a plugin message on the `atlas_minimap:policy` channel (UTF-8 JSON, up to 2048 bytes).
+
+You can inspect or use the ready-to-build **[AtlasPolicy Paper example plugin](https://github.com/syagox/Atlas-Minimap/tree/main/AtlasPolicyPluginExemple)** in the repository (`AtlasPolicyPluginExemple`) as a reference or starting point.
+
+```json
+{
+  "minimap": false,
+  "worldMap": false,
+  "waypoints": false,
+  "message": "Minimaps are disabled on this server."
+}
+```
+
+- Register the outgoing plugin channel `atlas_minimap:policy` and send the payload to the player on join (or when switching worlds).
+- Any omitted boolean field defaults to `true`. Send `"reset": true` (or set all flags back to `true`) to lift restrictions when the player enters an allowed world or lobby.
+- The `message` field is sanitized as plain text (formatting codes stripped, up to 240 characters).
+
 ## Available in 27 languages
 
 Atlas follows the language selected in Minecraft, including menus, settings, tooltips, messages, and compass labels. Unsupported languages fall back to English (US).
