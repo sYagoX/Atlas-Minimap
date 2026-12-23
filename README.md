@@ -78,6 +78,6 @@ Supported languages: Chinese (Simplified), Croatian, Danish, Dutch, English (US 
 
 Atlas is available for **Minecraft Java Edition with Fabric**.
 
-1. Install **Fabric Loader 0.19.5 or later** for your Minecraft version.
+1. Install **Fabric Loader 0.20.1 or later** for your Minecraft version.
 2. Install a compatible version of **Fabric API**.
 3. Add the Atlas Minimap JAR matching your exact Minecraft version to the client's `mods` folder.
